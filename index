@@ -178,7 +178,7 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
 </style></head>
 <body>
 <main>
-<h1 class="st-h" style="font-size: 2.2rem;">얼티메이트 - 메모장</h1>
+<h1 class="st-h" style="font-size: 2.2rem;">얼티메이트-메모장</h1>
 <p class="st-p">할 일을 기억하고, 일정을 스마트하게 채우다</p>
 
 <!-- 실시간 날짜 기반 당일 일정 체크리스트 영역 (웹 스튜디오 data-st="check" 호환 유지) -->
@@ -195,22 +195,7 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
 </div>
 
 <!-- 날짜별 일정 포화도 달력 영역 -->
-<section class="st-sec" id="saturation-calendar">
-  <div class="st-cal-wrap" data-st-in="up">
-    <div class="st-cal-head">
-      <button type="button" class="st-cal-nav" id="cal-prev" aria-label="이전 달">&lt;</button>
-      <h2 class="st-h" id="cal-month-title" style="margin:0;font-size:1.25rem;"></h2>
-      <button type="button" class="st-cal-nav" id="cal-next" aria-label="다음 달">&gt;</button>
-    </div>
-    <div class="st-cal-legend">
-      <span><i class="st-cal-dot" style="background:#22c55e;"></i>여유 (0~1개)</span>
-      <span><i class="st-cal-dot" style="background:#eab308;"></i>보통 (2~3개)</span>
-      <span><i class="st-cal-dot" style="background:#ef4444;"></i>포화 (4개 이상)</span>
-    </div>
-    <div class="st-cal-grid" id="cal-grid"></div>
-    <p class="st-cal-info" id="cal-info">날짜를 누르면 해당 날의 일정 개수를 확인할 수 있어요.</p>
-  </div>
-</section>
+
 
 <section class="st-sec st-hero" data-st-in="up">
   <h2 class="st-h">새 일정을 작성하고 <br>싶다면?</h2>
