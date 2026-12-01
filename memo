@@ -162,7 +162,7 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
 <div class="st-dset">
   <form class="st-sec st-dform" data-st="dform" data-tab="나의 일정" data-api="">
     <h2 class="st-h">오늘의 기록</h2>
-    <label class="st-fl"><span>날짜(시작일/필수)</span><input name="날짜(시작일/필수)" required="" type="date" data-today=""></label>
+    <label class="st-fl"><span>날짜(시작일)</span><input name="날짜(시작일)" required="" type="date" data-today=""></label>
     <label class="st-fl"><span>날짜(종료일)</span><input name="날짜(종료일)" type="date" data-today=""></label><label class="st-fl"><span>일정명</span><input name="일정명" required="" type="text" maxlength="100"></label>
     <label class="st-fl"><span>일정 상세 내용</span><textarea name="일정 상세 내용" maxlength="500"></textarea></label><button class="st-btn st-sub" type="submit">저장하기</button>
     
