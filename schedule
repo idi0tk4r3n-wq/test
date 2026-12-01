@@ -163,7 +163,7 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
   <p class="st-p">현재까지 작성한 일정을 확인하세요.</p>
   <div class="st-dset">
     
-    <section class="st-sec st-dlist" data-st="dlist" data-tab="나의 일정" data-api="https://script.google.com/macros/s/AKfycbwBcuuC2nX-bynkXUFohDcODbUtaHxIKhUfywPRXvKfeolJ81K2NkPtOowMSr6i9CE3/exec" data-show="날짜(시작),날짜(끝),일정" data-view="table" data-sort="날짜" data-limit="50" data-search="">
+    <section class="st-sec st-dlist" data-st="dlist" data-tab="나의 일정" data-api="https://script.google.com/macros/s/AKfycbwBcuuC2nX-bynkXUFohDcODbUtaHxIKhUfywPRXvKfeolJ81K2NkPtOowMSr6i9CE3/exec" data-show="날짜(시작일),날짜(종료일),일정명" data-view="table" data-sort="날짜" data-limit="50" data-search="">
       <div class="st-dl-top">
         <h2 class="st-h">일정 리스트</h2>
         <button class="st-dl-rf" type="button">↻ 새로고침</button>
@@ -172,7 +172,7 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
     </section>
     <div class="st-dset">
       
-      <section class="st-sec st-dlist" data-st="dlist" data-tab="나의 일정" data-api="https://script.google.com/macros/s/AKfycbwBcuuC2nX-bynkXUFohDcODbUtaHxIKhUfywPRXvKfeolJ81K2NkPtOowMSr6i9CE3/exec" data-show="날짜(시작),날짜(끝),일정,상세 내용" data-view="card" data-sort="날짜" data-desc="1" data-limit="10" data-search="">
+      <section class="st-sec st-dlist" data-st="dlist" data-tab="나의 일정" data-api="https://script.google.com/macros/s/AKfycbwBcuuC2nX-bynkXUFohDcODbUtaHxIKhUfywPRXvKfeolJ81K2NkPtOowMSr6i9CE3/exec" data-show="날짜(시작일),날짜(종료일),일정명,일정 상세 내용" data-view="card" data-sort="날짜(시작일)" data-limit="10" data-search="">
         <div class="st-dl-top">
           <h2 class="st-h">상세 일정</h2>
           <button class="st-dl-rf" type="button">↻ 새로고침</button>
