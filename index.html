@@ -8,7 +8,7 @@ body{margin:0;font-family:"Noto Sans KR",system-ui,sans-serif;background:#fafafa
 main{max-width:760px;margin:0 auto;padding:24px 16px}
 </style>
 <style data-studio="css">
-:root{--st-accent:#e2557a}
+:root{--st-accent:#acff47}
 .st-nav{position:sticky;top:0;z-index:50;width:100%;box-sizing:border-box;background:#fff;background:rgba(255,255,255,.93);backdrop-filter:blur(6px);border-bottom:1px solid rgba(0,0,0,.08)}
 .st-nav-in{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;padding:10px 12px;max-width:960px;margin:0 auto}
 .st-nav-a{display:inline-block;padding:8px 14px;border-radius:999px;text-decoration:none;color:#333;font-weight:700;font-size:15px;line-height:1.2}
@@ -180,19 +180,16 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
 <main>
 <h1 class="st-h" style="font-size: 2.2rem;">얼티메이트-메모장</h1>
 <p class="st-p">할 일을 기억하고, 일정을 스마트하게 채우다</p>
+<section class="st-sec st-dlist" data-st="dlist" data-tab="나의 일정" data-api="https://script.google.com/macros/s/AKfycbwzHT4vDyj9p4SX8NJUT4C3Lrjt7HHmbMi62yzEEhgOUWYHlKrLSLdffbuKahxHmxPlsA/exec" data-show="시작일,종료일,일정명" data-view="bubble" data-sort="createdAt" data-limit="5" data-mine="">
+  <div class="st-dl-top">
+    <h2 class="st-h">기록 목록</h2>
+    <button class="st-dl-rf" type="button">↻ 새로고침</button>
+  </div>
+  <div class="st-dl-out" aria-live="polite"></div>
+</section>
 
 <!-- 실시간 날짜 기반 당일 일정 체크리스트 영역 (웹 스튜디오 data-st="check" 호환 유지) -->
-<div class="st-sec st-check" data-st="check" id="today-checklist">
-  <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
-    <h2 class="st-h" style="margin:0;">오늘의 일정 점검</h2>
-    <span id="today-date-label" style="font-size: 0.95rem; font-weight: 700; color: rgb(101, 148, 0);"></span>
-  </div>
-  <div id="today-list-items"></div>
-  <div class="st-bar">
-    <i></i>
-  </div>
-  <p class="st-cnt"></p>
-</div>
+
 
 <!-- 날짜별 일정 포화도 달력 영역 -->
 
