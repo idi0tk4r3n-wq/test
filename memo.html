@@ -8,7 +8,7 @@ body{margin:0;font-family:"Noto Sans KR",system-ui,sans-serif;background:#fafafa
 main{max-width:760px;margin:0 auto;padding:24px 16px}
 </style>
 <style data-studio="css">
-:root{--st-accent:#e2557a}
+:root{--st-accent:#acff47}
 .st-nav{position:sticky;top:0;z-index:50;width:100%;box-sizing:border-box;background:#fff;background:rgba(255,255,255,.93);backdrop-filter:blur(6px);border-bottom:1px solid rgba(0,0,0,.08)}
 .st-nav-in{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;padding:10px 12px;max-width:960px;margin:0 auto}
 .st-nav-a{display:inline-block;padding:8px 14px;border-radius:999px;text-decoration:none;color:#333;font-weight:700;font-size:15px;line-height:1.2}
@@ -160,14 +160,15 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
 </div>
 <p class="st-p">필요한 일정을 기록해 보세요.</p>
 <div class="st-dset">
-  <form class="st-sec st-dform" data-st="dform" data-tab="나의 일정" data-api="">
-    <h2 class="st-h">오늘의 기록</h2>
-    <label class="st-fl"><span>날짜(시작일)</span><input name="날짜(시작일)" required="" type="date" data-today=""></label>
-    <label class="st-fl"><span>날짜(종료일)</span><input name="날짜(종료일)" type="date" data-today=""></label><label class="st-fl"><span>일정명</span><input name="일정명" required="" type="text" maxlength="100"></label>
-    <label class="st-fl"><span>일정 상세 내용</span><textarea name="일정 상세 내용" maxlength="500"></textarea></label><button class="st-btn st-sub" type="submit" style="background-color: rgb(101, 148, 0);">저장하기</button>
+  
+  <form class="st-sec st-dform" data-st="dform" data-tab="나의 일정" data-api="https://script.google.com/macros/s/AKfycbwzHT4vDyj9p4SX8NJUT4C3Lrjt7HHmbMi62yzEEhgOUWYHlKrLSLdffbuKahxHmxPlsA/exec">
+    <h2 class="st-h">기록하기</h2>
+    <label class="st-fl"><span>시작일</span><input name="시작일" required="" type="date" data-today=""></label>
+    <label class="st-fl"><span>종료일</span><input name="종료일" required="" type="date" data-today=""></label>
     
-    
-    
+    <label class="st-fl"><span>일정명</span><input name="일정명" required="" type="text" maxlength="100"></label>
+    <label class="st-fl"><span>일정 내용</span><textarea name="일정 내용" maxlength="500"></textarea></label><button class="st-btn st-sub" type="submit" style="background-color: rgb(101, 148, 0);">저장하기</button>
+    <p class="st-fmsg" aria-live="polite"></p>
   </form>
   
   
